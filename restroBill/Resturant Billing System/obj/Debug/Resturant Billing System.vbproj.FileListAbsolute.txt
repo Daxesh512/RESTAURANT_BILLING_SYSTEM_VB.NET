@@ -1,0 +1,31 @@
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\bin\Debug\Resturant Billing System.exe
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\bin\Debug\Resturant Billing System.pdb
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\bin\Debug\Resturant Billing System.xml
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant_Billing_System.Form1.resources
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant_Billing_System.Resources.resources
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant Billing System.vbproj.GenerateResource.Cache
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant Billing System.exe
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant Billing System.xml
+C:\Users\Arun\AppData\Local\Temporary Projects\Resturant Billing System\obj\Debug\Resturant Billing System.pdb
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant Billing System.exe
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant Billing System.xml
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant Billing System.pdb
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\bin\Debug\Resturant Billing System.exe
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\bin\Debug\Resturant Billing System.pdb
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\bin\Debug\Resturant Billing System.xml
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\ResolveAssemblyReference.cache
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant_Billing_System.Form1.resources
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant_Billing_System.Resources.resources
+D:\projects\tcs\Resturant Billing System\Resturant Billing System\obj\Debug\Resturant Billing System.vbproj.GenerateResource.Cache
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\bin\Debug\Resturant Billing System.exe
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\bin\Debug\Resturant Billing System.pdb
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\bin\Debug\Resturant Billing System.xml
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.vbprojResolveAssemblyReference.cache
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant_Billing_System.Form1.resources
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant_Billing_System.Resources.resources
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.vbproj.GenerateResource.Cache
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.vbproj.CoreCompileInputs.cache
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.exe
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.xml
+F:\Sem.4\VB.net Trials\restroBill\Resturant Billing System\obj\Debug\Resturant Billing System.pdb
